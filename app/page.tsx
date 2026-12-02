@@ -1,30 +1,32 @@
-import type { Metadata } from "next"
-import ReservationPortal from "@/components/reservation-portal"
+// Meraboco. Created by s.kenichi
+import Header from "@/components/header"
+import HeroSection from "@/components/hero-section"
+import AboutSection from "@/components/about-section"
+import RoomsSection from "@/components/rooms-section"
+import AmenitiesSection from "@/components/amenities-section"
+import AttractionsSection from "@/components/attractions-section"
+import ReservationSection from "@/components/reservation-section"
+import ContactSection from "@/components/contact-section"
+import Footer from "@/components/footer"
+import MouseEffects from "@/components/mouse-effects"
+import ScrollReveal from "@/components/scroll-reveal"
+import AssembleOnScroll from "@/components/assemble-on-scroll"
 
-export const metadata: Metadata = {
-  title: "ご予約・空室検索 | (公式)ホテルシロー | 千葉県船橋市のビジネスホテル",
-  description:
-    "ホテルシローのご予約・空室検索ページです。JR船橋駅南口から徒歩7分、無料駐車場、24時間受付。東京ディズニーリゾートへのアクセスも良好です。",
-  alternates: {
-    canonical: "https://hotel-shiro-official.com/reservation",
-  },
-  openGraph: {
-    title: "ご予約・空室検索 | (公式)ホテルシロー",
-    description:
-      "ホテルシローのご予約・空室検索ページです。JR船橋駅南口から徒歩7分、無料駐車場、24時間受付。",
-    url: "https://hotel-shiro-official.com/reservation",
-    type: "website",
-    images: ["https://hotel-shiro-official.com/images/hero/funabashi-cityscape.jpg"],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "ご予約・空室検索 | (公式)ホテルシロー",
-    description:
-      "ホテルシローのご予約・空室検索ページです。JR船橋駅南口から徒歩7分、無料駐車場、24時間受付。",
-    images: ["https://hotel-shiro-official.com/images/hero/funabashi-cityscape.jpg"],
-  },
-}
-
-export default function ReservationPage() {
-  return <ReservationPortal />
+export default function Home() {
+  return (
+    <main className="min-h-screen">
+      <MouseEffects />
+      <AssembleOnScroll />
+      <ScrollReveal />
+      <Header />
+      <HeroSection />
+      <AboutSection />
+      <RoomsSection />
+      <AmenitiesSection />
+      <AttractionsSection />
+      <ReservationSection />
+      <ContactSection />
+      <Footer />
+    </main>
+  )
 }
