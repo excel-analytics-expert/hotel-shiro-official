@@ -54,8 +54,6 @@ export const metadata: Metadata = {
   },
   verification: {
     google: '5YKCv39_on_4oWkC-D7gCfT9XNVxEvTuPvM3eifaaGQ',
-    yahoo: 'your-yahoo-verification-code',
-    yandex: 'your-yandex-verification-code',
   },
   openGraph: {
     title: '(公式)ホテルシローWebサイト | 千葉県船橋市のビジネスホテル',
@@ -107,6 +105,11 @@ export default function RootLayout({
     'name': 'ホテルシロー',
     'description': '千葉県船橋市にあるビジネスホテル。JR船橋駅南口から徒歩7分。',
     'url': 'https://hotel-shiro-official.com',
+    'image': 'https://hotel-shiro-official.com/images/hero/funabashi-cityscape.jpg',
+    'sameAs': [
+      'https://www.facebook.com/hotel.siro/',
+      'https://www.instagram.com/hotel_shiro_funabashi/'
+    ],
     'telephone': '+81-47-433-1126',
     'address': {
       '@type': 'PostalAddress',
